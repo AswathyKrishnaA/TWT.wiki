@@ -12,6 +12,7 @@ How to create a table.
 
 uploading files and images.
 
+![20220210_164451](https://user-images.githubusercontent.com/130308622/230789611-b246412a-153f-47f0-b094-7285781e225b.jpg)
 
 create a mail link.
 
