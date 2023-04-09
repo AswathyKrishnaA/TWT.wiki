@@ -6,5 +6,13 @@ Here is my text.
 
 How to create a table.
 
+| col1 | col2 | col3 | col 4 |
+--- | ---| --- | ---
+|  text |5 | text | 5 |
+
+uploading files and images.
+
+
+
 
 Welcome to the TWT wiki!
