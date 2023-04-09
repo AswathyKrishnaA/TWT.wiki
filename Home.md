@@ -13,6 +13,8 @@ How to create a table.
 uploading files and images.
 
 
+create a mail link.
 
+[aswathykrishnaa97@gmail.com](mailto:aswathykrishnaa97@gmail.com)
 
 Welcome to the TWT wiki!
